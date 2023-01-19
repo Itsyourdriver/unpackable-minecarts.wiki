@@ -1,3 +1,4 @@
+# IMPORTANT: if downloading from modrinth, DO NOT EXTRACT THE ZIP.
 # Installation
 First, download the pack from the "releases" tab or from https://driver.fyi/datapacks (scroll down and click download on this pack).
 
