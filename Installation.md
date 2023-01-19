@@ -1,5 +1,5 @@
 # Installation
-First, download the pack from the "releases" tab or from https://www.itsyourdriver.xyz/datapacks (scroll down and click download on this pack).
+First, download the pack from the "releases" tab or from https://driver.fyi/datapacks (scroll down and click download on this pack).
 
 
 Once, you have the pack, extract it out of the zip.
