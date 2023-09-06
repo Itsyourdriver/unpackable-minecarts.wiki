@@ -1,6 +1,7 @@
 # IMPORTANT: if downloading from modrinth, DO NOT EXTRACT THE ZIP. The files on modrinth are setup to be drop in, no extracting required, this page is mostly related to the way github does releases.
 # Installation
-First, download the pack from the "releases" tab or from https://driver.fyi/datapacks (scroll down and click download on this pack).
+First, download the pack from the "releases" tab or from modrinth: https://modrinth.com/datapack/unpackableminecarts
+
 
 
 Once, you have the pack, extract it out of the zip.
